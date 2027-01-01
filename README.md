@@ -26,7 +26,7 @@ Each dimension has its own `min` / `max` bounds; the highest placeable Y is `max
 ## 安装
 
 1. 备份整个服务端和世界目录。
-2. 下载 [Altura-1.0.0.zip](https://github.com/Caesar1486/Altura/releases/latest)，解压得到 `Altura` 文件夹。
+2. 下载 [Altura-1.1.0.zip](https://github.com/Caesar1486/Altura/releases/latest)，解压得到 `Altura` 文件夹。
 3. 把 `Altura` 文件夹放进服务端 `mods/`（旧版 PreLoader 使用 `plugins/`），重启服务端。
 
 首次启动会生成 `mods/Altura/config/config.json` 和 `mods/Altura/config/config.last-good.json`。修改配置后重启，或在控制台执行 `/altura reload`。
@@ -99,6 +99,10 @@ Each dimension has its own `min` / `max` bounds; the highest placeable Y is `max
 别名 `/al`，权限等级 1（GameDirectors，默认 OP）。`/altura reload` 不重建已加载区块，完整生效需要重启服务端。
 
 ## 更新记录
+
+### 1.1.0
+1. 源码按高度规则、配置存储、内存补丁和 MOD 入口分层，行为与 1.0.0 一致。
+2. 构建工作流覆盖 LeviLamina 26.10.14、26.20.7、26.32.2、26.40.6、26.51.9、26.60.14，并在 26.60.14 上做服务端烟测。
 
 ### 1.0.0
 1. 支持主世界、下界、末地分别配置最低与最高 Y。
